@@ -48,26 +48,71 @@ theme_choice = st.sidebar.radio(
 )
 st.session_state.theme = theme_choice
 
+
 if theme_choice == "다크":
     st.markdown(
         """
         <style>
-        .stApp { background-color: #111827; color: #F9FAFB; }
-        [data-testid="stSidebar"] { background-color: #1F2937; }
+        .stApp, [data-testid="stHeader"] {
+            background-color: #111827;
+        }
+
+        [data-testid="stSidebar"] {
+            background-color: #1F2937;
+        }
+
+        /* 전체 글자색 */
+        .stApp h1, .stApp h2, .stApp h3,
+        .stApp h4, .stApp p, .stApp span,
+        .stApp label, .stApp li,
+        .stApp [data-testid="stMarkdownContainer"],
+        .stApp [data-testid="stCaptionContainer"],
+        [data-testid="stSidebar"] p,
+        [data-testid="stSidebar"] span,
+        [data-testid="stSidebar"] label {
+            color: #F9FAFB !important;
+        }
+
+        /* 입력창 */
+        .stApp input,
+        .stApp textarea,
+        .stApp [data-baseweb="select"] *,
+        .stApp [data-baseweb="input"] * {
+            color: #F9FAFB !important;
+            background-color: #1F2937 !important;
+        }
+
+        /* 버튼 */
+        .stApp button {
+            color: #F9FAFB !important;
+        }
+
+        /* 통계 카드 */
         [data-testid="stMetric"] {
             background-color: #1F2937;
             border: 1px solid #374151;
             padding: 12px;
             border-radius: 10px;
         }
-        div[data-baseweb="select"] > div,
-        div[data-baseweb="input"] > div {
-            background-color: #1F2937;
+
+        [data-testid="stMetricValue"],
+        [data-testid="stMetricLabel"] {
+            color: #F9FAFB !important;
+        }
+
+        /* 안내 메시지 */
+        [data-testid="stAlert"] * {
+            color: #F9FAFB !important;
+        }
+
+        hr {
+            border-color: #374151 !important;
         }
         </style>
         """,
         unsafe_allow_html=True
     )
+
 
 page = st.sidebar.radio(
     "메뉴",
