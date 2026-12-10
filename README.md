@@ -1,4 +1,4 @@
-# 🎖️ 군 복무 통합 관리
+# 군 복무 통합 관리
 
 Streamlit으로 제작한 군 복무 관리 웹 프로그램입니다. 입대일과 군종을 바탕으로 전역 예정일을 계산하고, 계급별 급여 추정 및 휴가 일정을 관리할 수 있습니다.
 
@@ -40,14 +40,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Streamlit Community Cloud 배포
-
-1. 프로젝트 파일을 GitHub 저장소에 업로드합니다.
-2. [Streamlit Community Cloud](https://share.streamlit.io/)에 접속해 GitHub 계정으로 로그인합니다.
-3. **Create app**을 선택합니다.
-4. 저장소와 브랜치를 선택합니다.
-5. Main file path에 `app.py`를 입력합니다.
-6. **Deploy**를 눌러 배포합니다.
 
 ## 프로젝트 구조
 
